@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ns2:weather-observation xmlns:ns2="http://example.org/weather-observation">
+    <timeStamp>2025-10-16T07:05:24.527087608</timeStamp>
+    <unit>Kelvin</unit>
+    <value>304.0860964754278</value>
+</ns2:weather-observation>
